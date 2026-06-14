@@ -30,6 +30,12 @@ pip install -r requirements.txt
 
 [ereter.net](http://ereter.net/) の難易度表のデータは `./data/model_data.csv` として用意されています。(ときどき更新します)
 
+`model_data.csv` を手動で更新したい場合は、`data/ereternet_difficulty_diffonly.csv` を最新のものに差し替えた上で、以下のコマンドを実行してください。
+
+```bash
+python data/process_model_data.py data/ereternet_difficulty_diffonly.csv > data/model_data.csv
+```
+
 自分のクリア状況を表す `./data/new_examinee_data.csv` を用意してください。
 
 `new_examinee_data.csv` は `song_id` と `result` の2カラムを持ちます。
