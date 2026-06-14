@@ -74,7 +74,7 @@ python data/process_model_data.py data/ereternet_difficulty_diffonly.csv > data/
 このようなファイルが用意されていれば、`process_new_examinee_data.py` スクリプトを利用して、`new_examinee_data.csv` を生成できます。
 
 ```bash
-python process_new_examinee_data.py clear_ability.csv > new_examinee_data.csv
+python data/process_new_examinee_data.py data/clear_ability.csv > data/new_examinee_data.csv
 ```
 
 ## 実行
