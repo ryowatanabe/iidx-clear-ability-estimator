@@ -129,10 +129,24 @@ env/
 .pyright/
 
 # pycharm
+.idea
 .idea/
 
 # VS Code
+.vscode
 .vscode/
+
+# WSL / environment artifacts
+.bash_profile
+.bashrc
+.gitconfig
+.gitmodules
+.mcp.json
+.profile
+.ripgreprc
+.serena/
+.zprofile
+.zshrc
 
 # macOS
 .DS_Store
