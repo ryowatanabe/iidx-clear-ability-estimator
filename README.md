@@ -30,11 +30,32 @@ pip install -r requirements.txt
 
 [ereter.net](http://ereter.net/) の難易度表のデータは `./data/model_data.csv` として用意されています。(ときどき更新します)
 
-`model_data.csv` を手動で更新したい場合は、`data/ereternet_difficulty_diffonly.csv` を最新のものに差し替えた上で、以下のコマンドを実行してください。
+`model_data.csv` を手動で更新したい場合は、以下の手順で行います。
 
-```bash
-python data/process_model_data.py data/ereternet_difficulty_diffonly.csv > data/model_data.csv
-```
+1. 別リポジトリ [iidx-dp-unofficial-difficulty-scraper](https://github.com/ryowatanabe/iidx-dp-unofficial-difficulty-scraper) で ereter.net の最新の難易度データを取得し、CSV に出力します (セットアップ手順は同リポジトリの README を参照してください)。
+
+    ```bash
+    cd ../iidx-dp-unofficial-difficulty-scraper
+    source .venv/bin/activate
+    scrapy crawl ereternet
+    ./export_csv.py
+    deactivate
+    cd -
+    ```
+
+2. 出力された `ereternet_difficulty_diffonly.csv` を本リポジトリの `data/` にコピーします。
+
+    ```bash
+    cp ../iidx-dp-unofficial-difficulty-scraper/data/ereternet_difficulty_diffonly.csv data/
+    ```
+
+3. 以下のコマンドで `model_data.csv` を生成します。
+
+    ```bash
+    python data/process_model_data.py data/ereternet_difficulty_diffonly.csv > data/model_data.csv
+    ```
+
+なお、スクレイパーはローカルDBに蓄積したデータを出力するため、ereter.net から削除された楽曲も含まれます。自分のクリア状況データに含まれない楽曲は推定時に無視されるため、そのままで問題ありません。
 
 自分のクリア状況を表す `./data/new_examinee_data.csv` を用意してください。
 
