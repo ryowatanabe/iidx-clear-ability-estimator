@@ -42,7 +42,7 @@ song_id,name,difficulty,play_date_raw,play_date,played,easy_date_raw,easy_date,e
 616,GENOCIDE,ANOTHER,,,-1,,,-1,,,-1,,,-1
 618,gigadelic,HYPER,2023/04/19,2023/04/19,0,2023/12/15,2023/12/15,1,,,0,,,0
 619,gigadelic,ANOTHER,2023/06/27,2023/06/27,0,2024/10/12,2024/10/12,1,2026/05/02,2026/05/02,1,,,0
-646,Sphere,ANOTHER,2023/06/23,2023/06/23,0,,,0,2024/12/02,2024/12/02,1,,,0
+646,Sphere,ANOTHER,2023/06/23,2023/06/23,0,,,1,2024/12/02,2024/12/02,1,,,0
 660,ピアノ協奏曲第１番”蠍火”,ANOTHER,,,-1,,,-1,,,-1,,,-1
 696,garden,ANOTHER,1,1,0,2024/05/25,2024/05/25,1,,,0,,,0
 709,INAZUMA,ANOTHER,2024/02/21,2024/02/21,0,,,0,,,0,,,0
@@ -132,7 +132,7 @@ song_id,name,difficulty,play_date_raw,play_date,played,easy_date_raw,easy_date,e
 1773,The Sampling Paradise,ANOTHER,2025/07/26,2025/07/26,0,2026/01/04,2026/01/04,1,,,0,,,0
 1782,Todestrieb,ANOTHER,,,-1,,,-1,,,-1,,,-1
 1788,WONDER WALKER,ANOTHER,2023/12/16,2023/12/16,0,2024/12/22,2024/12/22,1,,,0,,,0
-1791,YAKSHA,ANOTHER,2025/11/15,2025/11/15,0,,,0,,,0,,,0
+1791,YAKSHA,ANOTHER,2025/11/15,2025/11/15,0,2026/12/20,2026/12/20,1,,,0,,,0
 1794,yellow head joe,ANOTHER,2023/01/03,2023/01/03,0,2023/10/07,2023/10/07,1,2025/12/11,2025/12/11,1,,,0
 1806,君のハートにロックオン,ANOTHER,,,-1,,,-1,,,-1,,,-1
 1809,子供の落書き帳,ANOTHER,2023/01/02,2023/01/02,0,2023/09/08,2023/09/08,1,,,0,,,0
@@ -152,7 +152,7 @@ song_id,name,difficulty,play_date_raw,play_date,played,easy_date_raw,easy_date,e
 1920,Little Star,ANOTHER,2023/01/02,2023/01/02,0,2023/03/09,2023/03/09,1,2026/02/11,2026/02/11,1,,,0
 1932,neu,ANOTHER,,,-1,,,-1,,,-1,,,-1
 1941,Plan 8,ANOTHER,2024/02/24,2024/02/24,0,2025/04/20,2025/04/20,1,,,0,,,0
-1953,Proof of the existence,ANOTHER,2024/05/06,2024/05/06,0,,,0,,,0,,,0
+1953,Proof of the existence,ANOTHER,2024/05/06,2024/05/06,0,2026/12/30,2026/12/30,1,,,0,,,0
 1962,rumrum triplets,ANOTHER,1,1,0,2023/08/22,2023/08/22,1,,,0,,,0
 1977,Sol Cosine Job 2,ANOTHER,2025/2/23,2025/2/23,0,2025/12/13,2025/12/13,1,,,0,,,0
 1983,STULTI,ANOTHER,,,-1,,,-1,,,-1,,,-1
@@ -163,7 +163,7 @@ song_id,name,difficulty,play_date_raw,play_date,played,easy_date_raw,easy_date,e
 2010,True Blue,ANOTHER,2023/03/25,2023/03/25,0,2024/01/05,2024/01/05,1,,,0,,,0
 2013,Valanga,ANOTHER,2026/09/13,2026/09/13,0,,,0,,,0,,,0
 2028,Zirkfied,ANOTHER,,,-1,,,-1,,,-1,,,-1
-2031,ΕΛΠΙΣ,ANOTHER,2023/03/31,2023/03/31,0,2023/12/10,2023/12/10,1,,,0,,,0
+2031,ΕΛΠΙΣ,ANOTHER,2023/03/31,2023/03/31,0,2023/12/10,2023/12/10,1,2026/12/30,2026/12/30,1,,,0
 2034,アストライアの双皿,ANOTHER,2024/08/17,2024/08/17,0,2025/12/13,2025/12/13,1,,,0,,,0
 2040,カジノファイヤーことみちゃん,ANOTHER,2023/01/03,2023/01/03,0,2024/02/03,2024/02/03,1,,,0,,,0
 2043,キャトられ恋はモ～モク,ANOTHER,,,-1,,,-1,,,-1,,,-1
@@ -177,7 +177,7 @@ song_id,name,difficulty,play_date_raw,play_date,played,easy_date_raw,easy_date,e
 2090,Adularia,ANOTHER,2023/11/05,2023/11/05,0,2024/12/28,2024/12/28,1,,,0,,,0
 2096,Ancient Scapes,ANOTHER,2024/02/24,2024/02/24,0,2025/02/09,2025/02/09,1,,,0,,,0
 2097,Ancient Scapes,LEGGENDARIA,,,-1,,,-1,,,-1,,,-1
-2109,BRAINSTORM,ANOTHER,1,1,0,2023/01/15,2023/01/15,1,,,0,,,0
+2109,BRAINSTORM,ANOTHER,1,1,0,2023/01/15,2023/01/15,1,2026/12/18,2026/12/18,1,,,0
 2121,Close the World feat.a☆ru,ANOTHER,2023/03/02,2023/03/02,0,2023/09/09,2023/09/09,1,,,0,,,0
 2122,Close the World feat.a☆ru,LEGGENDARIA,2025/08/17,2025/08/17,0,,,0,,,0,,,0
 2131,DARK LEGACY,ANOTHER,2024/05/06,2024/05/06,0,,,0,,,0,,,0
@@ -216,7 +216,7 @@ song_id,name,difficulty,play_date_raw,play_date,played,easy_date_raw,easy_date,e
 2386,Despair of ELFERIA,ANOTHER,2024/08/17,2024/08/17,0,2026/03/08,2026/03/08,1,,,0,,,0
 2389,EBONY & IVORY,ANOTHER,,,-1,,,-1,,,-1,,,-1
 2390,EBONY & IVORY,LEGGENDARIA,,,-1,,,-1,,,-1,,,-1
-2393,entelecheia,ANOTHER,,,-1,,,-1,,,-1,,,-1
+2393,entelecheia,ANOTHER,2026/12/30,2026/12/30,0,,,0,,,0,,,0
 2399,fallen leaves -IIDX edition-,ANOTHER,,,-1,,,-1,,,-1,,,-1
 2402,FANTASTIC THREE,ANOTHER,,,-1,,,-1,,,-1,,,-1
 2405,Flashes,ANOTHER,,,-1,,,-1,,,-1,,,-1
@@ -426,7 +426,7 @@ song_id,name,difficulty,play_date_raw,play_date,played,easy_date_raw,easy_date,e
 4162,TRANOID,LEGGENDARIA,,,-1,,,-1,,,-1,,,-1
 4168,魅惑のYUMMYスイーツ,ANOTHER,,,-1,,,-1,,,-1,,,-1
 4172,Secrets,LEGGENDARIA,#N/A,,-1,#N/A,,-1,#N/A,,-1,#N/A,,-1
-4178,ORCA,ANOTHER,,,-1,,,-1,,,-1,,,-1
+4178,ORCA,ANOTHER,2026/12/31,2026/12/31,0,,,0,,,0,,,0
 4187,Dans la nuit de l'eternite,ANOTHER,2023/12/05,2023/12/05,0,2025/7/12,2025/7/12,1,,,0,,,0
 4193,EROICA,ANOTHER,,,-1,,,-1,,,-1,,,-1
 4199,Smashing Wedge,ANOTHER,,,-1,,,-1,,,-1,,,-1
@@ -474,7 +474,7 @@ song_id,name,difficulty,play_date_raw,play_date,played,easy_date_raw,easy_date,e
 4563,SAMURAI-Scramble,LEGGENDARIA,2025/12/06,2025/12/06,0,,,0,,,0,,,0
 4564,the trigger of innocence,LEGGENDARIA,2024/12/21,2024/12/21,0,2024/12/29,2024/12/29,1,,,0,,,0
 4570,Angel's Ladder,ANOTHER,2024/6/6,2024/6/6,0,2025/07/13,2025/07/13,1,,,0,,,0
-4582,Don't believe the hype,ANOTHER,2025/2/23,2025/2/23,0,,,0,,,0,,,0
+4582,Don't believe the hype,ANOTHER,2025/2/23,2025/2/23,0,2026/12/18,2026/12/18,1,,,0,,,0
 4591,Fegrix,ANOTHER,2024/6/6,2024/6/6,0,2025/04/13,2025/04/13,1,,,0,,,0
 4597,GiGaGaHell,ANOTHER,2024/06/05,2024/06/05,0,2024/6/6,2024/6/6,1,,,0,,,0
 4609,LIVE DRIVING!! feat. 花たん,ANOTHER,2024/6/6,2024/6/6,0,2025/11/23,2025/11/23,1,,,0,,,0
@@ -500,7 +500,7 @@ song_id,name,difficulty,play_date_raw,play_date,played,easy_date_raw,easy_date,e
 4806,REVOLVER,LEGGENDARIA,,,-1,,,-1,,,-1,,,-1
 4807,Scripted Connection⇒ A mix,LEGGENDARIA,,,-1,,,-1,,,-1,,,-1
 4813,Flying Castle,ANOTHER,2025/11/03,2025/11/03,0,,,0,,,0,,,0
-4819,WHA,ANOTHER,,,-1,,,-1,,,-1,,,-1
+4819,WHA,ANOTHER,2026/12/30,2026/12/30,0,,,0,,,0,,,0
 4825,天邪鬼,ANOTHER,2025/05/11,2025/05/11,0,2026/04/18,2026/04/18,1,,,0,,,0
 4828,ABSOLUTE EVIL,ANOTHER,2025/08/11,2025/08/11,0,,,0,,,0,,,0
 4831,n/a,ANOTHER,,,-1,,,-1,,,-1,,,-1
@@ -527,7 +527,7 @@ song_id,name,difficulty,play_date_raw,play_date,played,easy_date_raw,easy_date,e
 4965,TECHNOPHOBIA,ANOTHER,2024/09/21,2024/09/21,0,,,0,,,0,,,0
 4992,儚キ戀ノ幻想譚,ANOTHER,2025/12/31,2025/12/31,0,,,0,,,0,,,0
 5016,I,ANOTHER,2025/08/20,2025/08/20,0,,,0,,,0,,,0
-5019,RINNE,ANOTHER,,,-1,,,-1,,,-1,,,-1
+5019,RINNE,ANOTHER,2026/12/31,2026/12/31,0,,,0,,,0,,,0
 5025,[ ]DENTITY,ANOTHER,,,-1,,,-1,,,-1,,,-1
 5028,VOLAQUAS,ANOTHER,2024/09/21,2024/09/21,0,,,0,,,0,,,0
 5031,ハイテックトキオ,LEGGENDARIA,,,-1,2025/03/26,2025/03/26,1,,,0,,,0
@@ -597,7 +597,7 @@ song_id,name,difficulty,play_date_raw,play_date,played,easy_date_raw,easy_date,e
 5482,CADENZA,ANOTHER,,,-1,,,-1,,,-1,,,-1
 5491,Xb10r,ANOTHER,2026/08/05,2026/08/05,0,2026/08/08,2026/08/08,1,,,0,,,0
 5494,Ambivalent Vermilia,ANOTHER,#N/A,,-1,#N/A,,-1,#N/A,,-1,#N/A,,-1
-5509,Stereo Beasts,ANOTHER,#N/A,,-1,#N/A,,-1,#N/A,,-1,#N/A,,-1
+5509,Stereo Beasts,ANOTHER,,,-1,,,-1,,,-1,,,-1
 5511,KING,LEGGENDARIA,#N/A,,-1,#N/A,,-1,#N/A,,-1,#N/A,,-1
 5513,Miracle 5ympho X,LEGGENDARIA,#N/A,,-1,#N/A,,-1,#N/A,,-1,#N/A,,-1
 5514,O/D*20,LEGGENDARIA,,,-1,,,-1,,,-1,,,-1
@@ -627,14 +627,14 @@ song_id,name,difficulty,play_date_raw,play_date,played,easy_date_raw,easy_date,e
 5632,Bring The Fire,ANOTHER,2026/03/12,2026/03/12,0,2026/03/13,2026/03/13,1,,,0,,,0
 5641,COSMIC V3LOCITY,ANOTHER,2026/08/05,2026/08/05,0,2026/08/09,2026/08/09,1,,,0,,,0
 5644,destination,ANOTHER,2026/03/12,2026/03/12,0,2026/03/15,2026/03/15,1,,,0,,,0
-5653,Drop Syndicate,ANOTHER,2026/03/13,2026/03/13,0,,,0,,,0,,,0
+5653,Drop Syndicate,ANOTHER,2026/03/13,2026/03/13,0,2026/12/27,2026/12/27,1,,,0,,,0
 5662,EX-MASSIVE FIGHTER,ANOTHER,2026/03/13,2026/03/13,0,,,0,,,0,,,0
 5674,Here We Go Now,ANOTHER,,,-1,2026/03/12,2026/03/12,1,2026/03/13,2026/03/13,1,,,0
 5680,Lightspeed,ANOTHER,#N/A,,-1,#N/A,,-1,#N/A,,-1,#N/A,,-1
 5689,NOIXIA,ANOTHER,2026/03/14,2026/03/14,0,,,0,,,0,,,0
 5707,Satellite Burst,ANOTHER,,,-1,2026/03/12,2026/03/12,1,,,0,,,0
 5716,u gotta beat,ANOTHER,,,-1,2026/03/12,2026/03/12,1,,,0,,,0
-5734,スパークリング☆彡ハイパーチューン！！,ANOTHER,,,-1,,,-1,2026/03/12,2026/03/12,1,,,0
+5734,スパークリング☆彡ハイパーチューン！！,ANOTHER,,,-1,,,1,2026/03/12,2026/03/12,1,,,0
 5752,灼熱 Lost Summer Dayz,ANOTHER,2026/03/12,2026/03/12,0,2026/03/12,2026/03/12,1,2026/03/13,2026/03/13,1,,,0
 5760,Scripted Connection⇒ H mix,LEGGENDARIA,2026/03/12,2026/03/12,0,2026/04/26,2026/04/26,1,,,0,,,0
 5762,ALBA -黎明-,LEGGENDARIA,#N/A,,-1,#N/A,,-1,#N/A,,-1,#N/A,,-1
